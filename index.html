@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Centro Colombo Chino de Negocios EAN · 3CN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --negro:#0B0A0C; --panel:#141215; --panel2:#1D1A1E;
+  --rojo:#6E0C18; --rojo2:#A31621; --rojo3:#C5293B;
+  --oro:#D4A22C; --oro2:#F5C84C; --oro3:#FFE9A8;
+  --marfil:#F4EFE6; --gris:#A89F93; --linea:#2C262B;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--negro);color:var(--marfil);font-family:'Manrope',sans-serif;line-height:1.6;
+ background-image:radial-gradient(1100px 600px at 110% -5%,rgba(163,22,33,.10),transparent 65%),radial-gradient(800px 500px at -10% 105%,rgba(212,162,44,.06),transparent 60%)}
+h1,h2,h3{font-family:'Anton',sans-serif;letter-spacing:.03em;text-transform:uppercase;font-weight:400}
+button{font-family:'Manrope',sans-serif;cursor:pointer}
+a{color:var(--oro2);text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.eyebrow{color:var(--oro);font-size:.74rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase}
+.sello{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border:2px solid var(--rojo2);color:var(--oro2);font-family:'Noto Serif SC',serif;font-size:1.35rem;border-radius:8px;background:linear-gradient(160deg,rgba(163,22,33,.30),rgba(163,22,33,.08));box-shadow:0 6px 18px -8px rgba(163,22,33,.7);flex:none}
+
+/* ====== NAV + TABS ====== */
+nav{position:sticky;top:0;z-index:60;background:rgba(11,10,12,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--linea)}
+.navin{display:flex;align-items:center;gap:14px;padding:12px 22px;max-width:1140px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Anton',sans-serif;font-size:1rem;color:#fff;white-space:nowrap}
+.logo .sello{width:34px;height:34px;font-size:1rem;border-radius:6px}
+.navcart{margin-left:auto;background:linear-gradient(160deg,var(--rojo3),var(--rojo2));color:#fff;border:none;border-radius:999px;padding:9px 18px;font-weight:800;font-size:.84rem;box-shadow:0 8px 20px -8px rgba(163,22,33,.8);white-space:nowrap}
+.navcart:hover{filter:brightness(1.12)}
+.tabbar{display:flex;gap:6px;max-width:1140px;margin:0 auto;padding:0 16px 10px;overflow-x:auto;scrollbar-width:none}
+.tabbar::-webkit-scrollbar{display:none}
+.tab{background:transparent;border:1px solid transparent;color:var(--gris);padding:9px 18px;border-radius:999px;font-weight:800;font-size:.86rem;white-space:nowrap;transition:.18s}
+.tab:hover{color:var(--oro2)}
+.tab.on{background:linear-gradient(160deg,rgba(212,162,44,.16),rgba(212,162,44,.04));border-color:var(--oro);color:var(--oro2)}
+
+main>section{display:none;animation:fadein .4s ease}
+main>section.active{display:block}
+@keyframes fadein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){main>section{animation:none}}
+
+/* ====== HERO (portada del deck) ====== */
+.hero{position:relative;overflow:hidden;text-align:center;
+ background:linear-gradient(170deg,#52050F 0%,#7A0E1B 34%,#5C0913 62%,#1A0205 100%)}
+.hero::before{content:"";position:absolute;inset:0;
+ background:repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 9px);pointer-events:none}
+.hero::after{content:"中";position:absolute;right:-30px;top:-70px;font-family:'Noto Serif SC',serif;font-size:24rem;color:rgba(245,200,76,.07);line-height:1;pointer-events:none}
+.heroin{padding:84px 22px 70px;max-width:980px;margin:0 auto;position:relative;z-index:1}
+.heroban{display:inline-block;background:#fff;color:#1a1a1a;font-weight:800;font-size:.8rem;letter-spacing:.12em;padding:8px 18px;border-bottom:4px solid var(--oro2);margin-bottom:30px}
+.hero h1{font-size:clamp(2.3rem,6.4vw,4.8rem);line-height:1.02;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero .sub{font-family:'Anton',sans-serif;color:var(--oro2);font-size:clamp(1.05rem,2.6vw,1.7rem);letter-spacing:.18em;text-transform:uppercase;margin:18px 0 8px}
+.hero .claim{color:rgba(255,255,255,.72);font-style:italic;margin-top:26px;font-size:.95rem}
+.herostats{display:flex;justify-content:center;gap:clamp(18px,4vw,52px);margin:36px 0 6px;flex-wrap:wrap}
+.herostats div{color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.06em}
+.herostats b{display:block;font-family:'Anton',sans-serif;font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--oro2)}
+
+/* ====== DIAGNÓSTICO ====== */
+.diagzone{padding:64px 0 84px}
+.dhead{text-align:center;max-width:680px;margin:0 auto 38px}
+.dhead h2{font-size:clamp(1.7rem,4vw,2.7rem);color:var(--oro2);margin:10px 0 12px}
+.dhead p{color:var(--gris)}
+.quiz{background:linear-gradient(165deg,var(--panel),#191014);border:1px solid var(--linea);border-top:4px solid var(--rojo2);border-radius:16px;padding:clamp(22px,4vw,42px);max-width:740px;margin:0 auto;box-shadow:0 30px 70px -40px rgba(163,22,33,.55)}
+.qbar{height:7px;background:var(--panel2);border-radius:99px;overflow:hidden;margin-bottom:26px}
+.qbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rojo2),var(--oro2));transition:width .35s}
+.qnum{color:var(--oro);font-weight:800;font-size:.78rem;letter-spacing:.22em;margin-bottom:8px;text-transform:uppercase}
+.qtext{font-size:clamp(1.1rem,2.6vw,1.35rem);font-weight:800;margin-bottom:20px;color:#fff}
+.qopts{display:grid;gap:11px}
+.qopt{background:var(--panel2);border:1px solid var(--linea);color:var(--marfil);text-align:left;padding:15px 18px;border-radius:11px;font-size:.96rem;font-weight:600;transition:.18s;display:flex;gap:12px;align-items:center}
+.qopt em{font-style:normal;color:var(--oro2);font-family:'Anton';font-size:.9rem}
+.qopt:hover{border-color:var(--oro);transform:translateX(5px);background:#241d22}
+.qskip{margin-top:24px;text-align:center}
+.qskip button{background:none;border:none;color:var(--gris);font-size:.85rem;text-decoration:underline}
+.result{display:none}
+.rscore{font-family:'Anton',sans-serif;font-size:clamp(2.6rem,7vw,3.6rem);color:var(--oro2);line-height:1}
+.rlabel{font-size:1.3rem;font-weight:800;color:#fff;margin:8px 0 10px}
+.rdesc{color:var(--gris);margin-bottom:22px}
+.rrecs{display:grid;gap:10px;margin-bottom:24px}
+.rrec{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--panel2);border:1px solid var(--linea);border-left:3px solid var(--oro);border-radius:10px;padding:12px 16px;font-weight:700;font-size:.92rem}
+.rrec span{color:var(--oro2);font-size:.8rem;white-space:nowrap}
+.cta{display:inline-block;background:linear-gradient(160deg,var(--oro2),var(--oro));color:#1a0508;font-weight:800;padding:14px 28px;border-radius:999px;border:none;font-size:.98rem;box-shadow:0 12px 30px -12px rgba(212,162,44,.7)}
+.cta:hover{filter:brightness(1.08)}
+.cta.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.4);box-shadow:none}
+.cta.ghost:hover{border-color:var(--oro2);color:var(--oro2)}
+.ctarow{display:flex;gap:12px;flex-wrap:wrap}
+.dalt{text-align:center;margin-top:34px;color:var(--gris);font-size:.9rem}
+
+/* ====== SECCIONES INTERNAS ====== */
+.sect{padding:64px 0 90px}
+.shead{text-align:center;max-width:720px;margin:0 auto 40px}
+.shead h2{font-size:clamp(1.7rem,4vw,2.6rem);color:var(--oro2);margin:12px 0 10px}
+.shead p{color:var(--gris)}
+.divisor{width:64px;height:3px;background:linear-gradient(90deg,var(--rojo2),var(--oro2));margin:0 auto;border-radius:99px}
+
+/* ====== CARDS (estilo deck: borde superior rojo) ====== */
+.filtros{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin-bottom:36px}
+.chip{background:var(--panel);border:1px solid var(--linea);color:var(--gris);padding:9px 18px;border-radius:999px;font-weight:800;font-size:.83rem}
+.chip.on{background:linear-gradient(160deg,var(--rojo3),var(--rojo2));border-color:var(--rojo2);color:#fff}
+.lineah{display:flex;align-items:center;gap:14px;margin:46px 0 20px}
+.lineah h3{font-size:1.3rem;color:#fff}
+.lineah small{color:var(--gris);font-weight:700;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.card{background:linear-gradient(170deg,var(--panel),#171116);border:1px solid var(--linea);border-top:4px solid var(--rojo2);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:.22s;position:relative}
+.card:hover{transform:translateY(-5px);border-color:rgba(212,162,44,.45);border-top-color:var(--oro2);box-shadow:0 24px 50px -22px rgba(163,22,33,.55)}
+.cico{font-family:'Noto Serif SC',serif;font-size:1.7rem;color:var(--oro2);width:54px;height:54px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(212,162,44,.4);border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(245,200,76,.18),rgba(245,200,76,.03));text-shadow:0 0 18px rgba(245,200,76,.5)}
+.badges{display:flex;gap:6px;flex-wrap:wrap;position:absolute;top:18px;right:18px}
+.badge{font-size:.64rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--linea);color:var(--gris);background:rgba(0,0,0,.3)}
+.badge.gratis{border-color:var(--oro);color:var(--oro2)}
+.badge.b2b{border-color:#5e7d9c;color:#9fc0e0}
+.badge.b2c{border-color:#7d9c5e;color:#bfe09f}
+.card h4{font-weight:800;font-size:1.06rem;color:#fff;line-height:1.32;text-transform:uppercase;letter-spacing:.02em}
+.card p{color:var(--gris);font-size:.89rem;flex:1}
+.precio{font-family:'Anton',sans-serif;font-size:1.45rem;color:var(--oro2)}
+.precio small{font-family:'Manrope';font-size:.7rem;color:var(--gris);display:block;font-weight:700;letter-spacing:.05em}
+.cardbtns{display:flex;gap:9px}
+.bdet{background:transparent;border:1px solid var(--linea);color:var(--marfil);padding:9px 14px;border-radius:8px;font-weight:700;font-size:.8rem}
+.bdet:hover{border-color:var(--oro2);color:var(--oro2)}
+.badd{background:linear-gradient(160deg,var(--rojo3),var(--rojo2));border:none;color:#fff;padding:9px 16px;border-radius:8px;font-weight:800;font-size:.8rem;flex:1}
+.badd:hover{filter:brightness(1.12)}
+.badd.in{background:linear-gradient(160deg,var(--oro2),var(--oro));color:#1a0508}
+.detalle{display:none;background:rgba(0,0,0,.32);border:1px solid var(--linea);border-radius:10px;padding:14px 16px;font-size:.84rem;color:var(--gris)}
+.detalle ul{margin-left:16px;display:grid;gap:5px}
+.detalle.open{display:block}
+.detalle .impacto{margin-top:12px;padding-top:12px;border-top:1px dashed var(--linea);color:var(--oro3)}
+.detalle .impacto b{color:var(--oro2);text-transform:uppercase;font-size:.72rem;letter-spacing:.14em;display:block;margin-bottom:4px}
+.recibe{display:flex;gap:9px;align-items:flex-start;background:linear-gradient(100deg,rgba(212,162,44,.13),rgba(212,162,44,.03));border:1px solid rgba(212,162,44,.32);border-radius:9px;padding:11px 13px;font-size:.83rem;color:var(--oro3);line-height:1.45}
+.recibe .tag{font-family:'Noto Serif SC',serif;color:var(--oro2);font-size:.95rem;flex:none;margin-top:1px}
+.recibe b{color:#fff;font-weight:800;display:block;font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;margin-bottom:2px}
+
+/* ====== ALIADOS ====== */
+.aud-impact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0 auto 40px;max-width:980px}
+.imp-card{background:linear-gradient(170deg,var(--panel),#171116);border:1px solid var(--linea);border-top:4px solid var(--rojo2);border-radius:12px;padding:24px;text-align:center}
+.imp-card .big{font-family:'Anton';font-size:1.9rem;color:var(--oro2);line-height:1}
+.imp-card h4{color:#fff;font-size:1rem;text-transform:uppercase;letter-spacing:.04em;margin:8px 0 6px}
+.imp-card p{color:var(--gris);font-size:.85rem}
+.perfiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:40px}
+.perfil{background:linear-gradient(170deg,var(--panel),#191014);border:1px solid var(--linea);border-top:4px solid var(--oro);border-radius:14px;padding:28px;display:flex;flex-direction:column;cursor:pointer;transition:.22s}
+.perfil:hover,.perfil.sel{transform:translateY(-5px);border-color:var(--oro2);box-shadow:0 26px 56px -26px rgba(212,162,44,.5)}
+.perfil.sel{background:linear-gradient(170deg,#211519,#2a161b)}
+.perfil .cico{margin-bottom:14px}
+.perfil h4{font-family:'Anton';color:var(--oro2);font-size:1.2rem;text-transform:uppercase;margin-bottom:6px}
+.perfil .rol{color:var(--gris);font-size:.88rem;margin-bottom:16px;flex:1}
+.perfil .blk{font-size:.84rem;margin-bottom:12px}
+.perfil .blk b{color:#fff;font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;display:block;margin-bottom:6px}
+.perfil .blk ul{list-style:none;display:grid;gap:5px;color:var(--gris)}
+.perfil .blk.gain ul li::before{content:"✦";color:var(--oro2);margin-right:8px}
+.perfil .blk.give ul li::before{content:"›";color:var(--rojo3);font-weight:900;margin-right:8px}
+.perfil .pick{margin-top:auto;background:transparent;border:1.5px solid var(--oro);color:var(--oro2);border-radius:999px;padding:11px;font-weight:800;font-size:.85rem}
+.perfil.sel .pick{background:linear-gradient(160deg,var(--oro2),var(--oro));color:#1a0508;border-color:transparent}
+.formbox{background:linear-gradient(165deg,var(--panel),#191014);border:1px solid var(--oro);border-radius:14px;padding:clamp(24px,4vw,38px);max-width:720px;margin:0 auto;box-shadow:0 30px 70px -40px rgba(212,162,44,.4)}
+.formbox h3{color:#fff;font-size:1.3rem;margin-bottom:6px}
+.formbox .lead{color:var(--gris);font-size:.9rem;margin-bottom:22px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.field{margin-bottom:14px}
+.field label{display:block;color:var(--oro2);font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;background:var(--panel2);border:1px solid var(--linea);color:var(--marfil);border-radius:9px;padding:12px 14px;font-family:'Manrope';font-size:.92rem}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--oro);box-shadow:0 0 0 3px rgba(212,162,44,.15)}
+.field textarea{resize:vertical;min-height:90px}
+.fmsg{margin-top:14px;padding:13px 16px;border-radius:9px;font-size:.88rem;font-weight:700;display:none}
+.fmsg.show{display:block}
+.fmsg.ok{background:rgba(120,160,90,.14);border:1px solid #7d9c5e;color:#cfe6b3}
+.fmsg.err{background:rgba(197,41,59,.14);border:1px solid var(--rojo3);color:#f3b9bf}
+
+/* ====== CAPTURA DE LEAD ====== */
+.lead-box{background:linear-gradient(165deg,#1a1014,#211318);border:1px solid rgba(212,162,44,.4);border-radius:12px;padding:22px;margin-top:22px}
+.lead-box h4{color:var(--oro2);font-family:'Anton';font-size:1.05rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px}
+.lead-box .ll{color:var(--gris);font-size:.85rem;margin-bottom:16px}
+.lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lead-grid .field{margin-bottom:0}
+.lead-grid .full{grid-column:1 / -1}
+.consent{display:flex;gap:10px;align-items:flex-start;margin:14px 0;font-size:.8rem;color:var(--gris);line-height:1.5}
+.consent input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--oro)}
+.consent a{text-decoration:underline}
+@media(max-width:760px){.lead-grid{grid-template-columns:1fr}}
+
+/* ====== PANEL INTERNO (leads) ====== */
+.admin-login{max-width:420px;margin:0 auto;background:linear-gradient(165deg,var(--panel),#191014);border:1px solid var(--oro);border-radius:14px;padding:32px;text-align:center}
+.admin-login .field{text-align:left;margin:18px 0}
+.admin-dash{display:none}
+.admin-dash.on{display:block}
+.admin-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.admin-bar .count{font-family:'Anton';color:var(--oro2);font-size:1.4rem}
+.admin-bar .grow{flex:1}
+.admin-bar button{background:transparent;border:1px solid var(--linea);color:var(--marfil);padding:9px 16px;border-radius:8px;font-weight:700;font-size:.84rem}
+.admin-bar button:hover{border-color:var(--oro2);color:var(--oro2)}
+.tablewrap{overflow-x:auto;border:1px solid var(--linea);border-radius:12px}
+table.leads{width:100%;border-collapse:collapse;font-size:.85rem;min-width:760px}
+table.leads th{background:var(--panel2);color:var(--oro2);text-align:left;padding:12px 14px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--linea);white-space:nowrap}
+table.leads td{padding:11px 14px;border-bottom:1px solid var(--linea);color:var(--marfil);vertical-align:top}
+table.leads tr:hover td{background:rgba(212,162,44,.05)}
+table.leads .det{color:var(--gris);font-size:.8rem;max-width:280px}
+.tipo-pill{display:inline-block;font-size:.68rem;font-weight:800;padding:3px 9px;border-radius:999px;border:1px solid var(--linea);color:var(--oro2);white-space:nowrap}
+
+/* ====== CALENDARIO ====== */
+.tline{position:relative;max-width:820px;margin:0 auto}
+.tline::before{content:"";position:absolute;left:22px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--rojo2),var(--oro2))}
+.tev{display:flex;gap:22px;padding:16px 0;position:relative}
+.tev .body{background:linear-gradient(170deg,var(--panel),#171116);border:1px solid var(--linea);border-top:4px solid var(--rojo2);border-radius:12px;padding:20px 22px;flex:1}
+.tev .body b{color:#fff;font-size:1.05rem;text-transform:uppercase;letter-spacing:.03em}
+.tev .body em{display:block;color:var(--oro2);font-style:normal;font-weight:800;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:5px}
+.tev .body p{color:var(--gris);font-size:.88rem;margin-top:7px}
+
+/* ====== PAQUETES ====== */
+.modetoggle{display:flex;justify-content:center;margin-bottom:30px}
+.modein{display:inline-flex;background:var(--panel);border:1px solid var(--linea);border-radius:999px;padding:5px}
+.modein button{background:transparent;border:none;color:var(--gris);padding:10px 24px;border-radius:999px;font-weight:800;font-size:.9rem}
+.modein button.on{background:linear-gradient(160deg,var(--oro2),var(--oro));color:#1a0508}
+.bundles{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-bottom:48px}
+.bundle{background:linear-gradient(165deg,#1a1014,#231318);border:1px solid var(--linea);border-top:4px solid var(--oro);border-radius:12px;padding:26px;transition:.22s}
+.bundle:hover{transform:translateY(-5px);box-shadow:0 24px 50px -22px rgba(212,162,44,.4)}
+.bundle h4{font-family:'Anton',sans-serif;color:var(--oro2);font-size:1.3rem;margin-bottom:8px;text-transform:uppercase}
+.bundle>p{color:var(--gris);font-size:.87rem}
+.bundle ul{list-style:none;display:grid;gap:6px;margin:14px 0 18px;color:var(--gris);font-size:.87rem}
+.bundle ul li::before{content:"·";color:var(--oro2);font-weight:900;margin-right:8px}
+.carrito{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:start}
+.cartbox{background:linear-gradient(165deg,var(--panel),#191014);border:1px solid var(--oro);border-radius:14px;padding:26px;position:sticky;top:120px;box-shadow:0 30px 70px -40px rgba(212,162,44,.5)}
+.cartbox h3{color:#fff;font-size:1.15rem;margin-bottom:14px}
+.citem{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--linea);font-size:.88rem}
+.citem b{font-weight:700;color:var(--marfil);flex:1}
+.citem .cp{color:var(--oro2);font-weight:800;white-space:nowrap}
+.citem button{background:none;border:none;color:var(--rojo3);font-weight:900;font-size:1.05rem;padding:2px 6px}
+.tot{display:flex;justify-content:space-between;padding:8px 0;font-weight:700;color:var(--gris);font-size:.9rem}
+.tot.final{color:#fff;font-size:1.05rem;border-top:2px solid var(--oro);margin-top:8px;padding-top:14px;align-items:center}
+.tot.final span{font-family:'Anton',sans-serif;color:var(--oro2);font-size:1.45rem}
+.vacio{color:var(--gris);font-size:.9rem;padding:16px 0}
+.notap{color:var(--gris);font-size:.73rem;margin-top:14px;line-height:1.55}
+
+/* ====== MODAL ====== */
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:90;padding:26px 16px;overflow:auto}
+.overlay.open{display:block}
+.manifiesto{max-width:660px;margin:0 auto;background:#FBF7EE;color:#1c1410;border-radius:8px;padding:clamp(24px,5vw,44px);position:relative;font-size:.92rem}
+.manifiesto h3{font-size:1.45rem;color:#7A0E1B}
+.manifiesto .sub{color:#6b5d4e;font-weight:700;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;margin:4px 0 22px;max-width:78%}
+.mline{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #e4dac8}
+.mline span:last-child{font-weight:800;color:#7A0E1B;white-space:nowrap}
+.mtot{display:flex;justify-content:space-between;padding:14px 0 0;font-weight:800;font-size:1.12rem;color:#1c1410}
+.stamp{position:absolute;right:clamp(16px,4vw,36px);top:clamp(16px,4vw,36px);width:68px;height:68px;border:3px solid #A31621;border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif SC',serif;font-size:1.9rem;color:#A31621;transform:rotate(-8deg);opacity:.85}
+.mfoot{margin-top:24px;color:#6b5d4e;font-size:.77rem}
+.mbtns{max-width:660px;margin:16px auto 0;display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
+.mbtns .cta{padding:11px 22px;font-size:.88rem}
+
+footer{padding:46px 22px;text-align:center;color:var(--gris);font-size:.84rem;background:linear-gradient(180deg,transparent,#170306);border-top:1px solid var(--linea)}
+footer .claim2{color:var(--oro2);letter-spacing:.26em;text-transform:uppercase;font-weight:800;font-size:.76rem;margin-bottom:10px}
+
+@media(max-width:760px){
+  .carrito{grid-template-columns:1fr}
+  .cartbox{position:static}
+  .hero::after{font-size:13rem;right:-50px}
+  .badges{position:static;order:-1}
+  .navin{padding:10px 16px}
+  .frow{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="navin">
+    <div class="logo"><span class="sello">桥</span><span class="lgtxt">3CN · UNIVERSIDAD EAN</span></div>
+    <button class="navcart" onclick="go('paquetes')">Mi paquete · <span id="cartCount">0</span></button>
+  </div>
+  <div class="tabbar">
+    <button class="tab on" id="tab-inicio" onclick="go('inicio')">Inicio · Diagnóstico</button>
+    <button class="tab" id="tab-servicios" onclick="go('servicios')">Servicios</button>
+    <button class="tab" id="tab-calendario" onclick="go('calendario')">Calendario cultural</button>
+    <button class="tab" id="tab-paquetes" onclick="go('paquetes')">Mi paquete</button>
+    <button class="tab" id="tab-aliados" onclick="go('aliados')">Sea aliado</button>
+  </div>
+</nav>
+
+<main>
+<!-- ============ INICIO: HERO + DIAGNÓSTICO ============ -->
+<section id="inicio" class="active">
+  <header class="hero">
+    <div class="heroin">
+      <div class="heroban">UNIVERSIDAD EAN · CÁMARA COLOMBO-CHINA</div>
+      <h1>Centro Colombo Chino<br>de Negocios</h1>
+      <p class="sub">Su puente estratégico</p>
+      <div class="herostats">
+        <div><b>1.400 M</b>Consumidores</div>
+        <div><b>USD 18.000 M</b>Comercio bilateral</div>
+        <div><b>4</b>Líneas de negocio</div>
+        <div><b>1</b>Ecosistema único</div>
+      </div>
+      <p class="claim">Cooperación · Confianza · Resultados · Universidad EAN</p>
+    </div>
+  </header>
+
+  <div class="diagzone wrap">
+    <div class="dhead">
+      <span class="sello">诊</span>
+      <h2>Diagnóstico Empresarial Gratuito</h2>
+      <p>10 preguntas · 3 minutos. Conozca su nivel de preparación para el mercado chino y reciba una ruta de servicios a su medida. Es su puerta de entrada al ecosistema 3CN — sin costo y sin compromiso.</p>
+    </div>
+    <div class="quiz">
+      <div class="qbar"><i id="qbarFill"></i></div>
+      <div id="qbody">
+        <p class="qnum" id="qnum">Pregunta 1 de 10</p>
+        <p class="qtext" id="qtext"></p>
+        <div class="qopts" id="qopts"></div>
+        <p class="qskip"><button onclick="go('servicios')">Prefiero explorar el catálogo sin diagnóstico →</button></p>
+      </div>
+      <div class="result" id="qresult">
+        <p class="qnum">Resultado de su diagnóstico</p>
+        <div class="rscore" id="rscore">0 / 20</div>
+        <p class="rlabel" id="rlabel"></p>
+        <p class="rdesc" id="rdesc"></p>
+        <p class="eyebrow" style="margin-bottom:10px">Servicios recomendados para su perfil</p>
+        <div class="rrecs" id="rrecs"></div>
+        <div class="ctarow">
+          <button class="cta" onclick="addRecs()">Agregar recomendados a mi paquete</button>
+          <button class="cta ghost" onclick="resetQuiz()">Repetir diagnóstico</button>
+        </div>
+        <div class="lead-box">
+          <h4>Reciba su diagnóstico y hoja de ruta</h4>
+          <p class="ll">Déjenos sus datos y un asesor del Centro le enviará el resultado y agendará su sesión gratuita de 30 minutos.</p>
+          <div class="lead-grid">
+            <div class="field"><label>Nombre</label><input id="dNombre" type="text" placeholder="Su nombre"></div>
+            <div class="field"><label>Empresa</label><input id="dOrg" type="text" placeholder="Su empresa (opcional)"></div>
+            <div class="field"><label>Correo</label><input id="dMail" type="email" placeholder="nombre@correo.com"></div>
+            <div class="field"><label>Teléfono</label><input id="dTel" type="tel" placeholder="+57 ___ ___ ____"></div>
+          </div>
+          <label class="consent"><input type="checkbox" id="dConsent"><span>Autorizo a la Universidad EAN el tratamiento de mis datos para ser contactado, conforme a su <a href="#" onclick="return false">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+          <button class="cta" style="width:100%" onclick="enviarDiagnostico()">Enviar y agendar mi sesión</button>
+          <div class="fmsg" id="dResp"></div>
+        </div>
+      </div>
+    </div>
+    <p class="dalt">¿Ya sabe lo que necesita? <a href="#" onclick="go('servicios');return false">Explore el portafolio completo</a> o <a href="#" onclick="go('paquetes');return false">arme su paquete directamente</a>.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section id="servicios">
+  <div class="sect wrap">
+    <div class="shead">
+      <span class="sello">服</span>
+      <h2>Portafolio de Servicios 360°</h2>
+      <div class="divisor"></div>
+      <p style="margin-top:14px">Cuatro líneas de negocio, un solo ecosistema. Explore libremente y agregue servicios a su paquete — con o sin diagnóstico previo.</p>
+    </div>
+    <div class="filtros" id="filtros"></div>
+    <div id="catalogo"></div>
+  </div>
+</section>
+
+<!-- ============ CALENDARIO ============ -->
+<section id="calendario">
+  <div class="sect wrap">
+    <div class="shead">
+      <span class="sello">节</span>
+      <h2>Calendario Cultural 3CN</h2>
+      <div class="divisor"></div>
+      <p style="margin-top:14px">La cultura es la primera puerta de los negocios. Eventos abiertos con registro gratuito durante todo el año.</p>
+    </div>
+    <div class="tline" id="tline"></div>
+  </div>
+</section>
+
+<!-- ============ PAQUETES ============ -->
+<section id="paquetes">
+  <div class="sect wrap">
+    <div class="shead">
+      <span class="sello">包</span>
+      <h2>Arme su Paquete Listo para Ejecutar</h2>
+      <div class="divisor"></div>
+      <p style="margin-top:14px">Elija una ruta sugerida o combine servicios a su medida. Al finalizar obtendrá un resumen con precios para presentar a su junta — o para inscribirse hoy mismo.</p>
+    </div>
+    <div class="modetoggle"><div class="modein">
+      <button id="mb2b" class="on" onclick="setMode('b2b')">Empresas · B2B</button>
+      <button id="mb2c" onclick="setMode('b2c')">Personas · B2C</button>
+    </div></div>
+    <div class="bundles" id="bundles"></div>
+    <div class="carrito">
+      <div>
+        <p class="eyebrow" style="margin-bottom:14px;display:block;text-align:center">Catálogo rápido <span id="modeLabel" style="color:var(--gris)">(empresas)</span></p>
+        <div class="grid" id="quickcat"></div>
+      </div>
+      <div class="cartbox">
+        <h3>Mi Paquete</h3>
+        <div id="cartItems"><p class="vacio">Aún no ha agregado servicios. Elija una ruta sugerida o agregue servicios del catálogo.</p></div>
+        <div id="cartTotals"></div>
+        <div class="lead-box" style="margin-top:18px">
+          <h4>Reciba su cotización</h4>
+          <p class="ll">Le enviamos este paquete y un asesor le contacta para ejecutarlo.</p>
+          <div class="field"><label>Nombre</label><input id="pNombre" type="text" placeholder="Su nombre"></div>
+          <div class="field"><label>Correo</label><input id="pMail" type="email" placeholder="nombre@correo.com"></div>
+          <div class="field" style="margin-bottom:0"><label>Teléfono</label><input id="pTel" type="tel" placeholder="+57 ___ ___ ____"></div>
+          <label class="consent"><input type="checkbox" id="pConsent"><span>Autorizo el tratamiento de mis datos por la Universidad EAN para ser contactado (Ley 1581 de 2012).</span></label>
+          <button class="cta" style="width:100%" onclick="openManifest()">Generar paquete y enviar al Centro</button>
+          <div class="fmsg" id="pResp"></div>
+        </div>
+        <p class="notap">* Los precios marcados con asterisco son estimados de referencia, sujetos a confirmación por la dirección del Centro. El descuento de paquete (10% al combinar 3 o más servicios pagos) es una propuesta comercial por aprobar. Valores en COP, antes de impuestos cuando aplique.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALIADOS ============ -->
+<section id="aliados">
+  <div class="sect wrap">
+    <div class="shead">
+      <span class="sello">盟</span>
+      <h2>Construya el Puente con Nosotros</h2>
+      <div class="divisor"></div>
+      <p style="margin-top:14px">El Centro crece con quienes saben de China. Si usted es consultor experto, presta servicios o representa una institución, únase a la red 3CN y reciba clientes calificados, respaldo EAN y proyección binacional.</p>
+    </div>
+
+    <div class="aud-impact">
+      <div class="imp-card"><div class="big">Clientes</div><h4>Demanda calificada</h4><p>El Diagnóstico Gratuito filtra y le entrega prospectos con necesidad real, no contactos fríos.</p></div>
+      <div class="imp-card"><div class="big">Marca EAN</div><h4>Respaldo institucional</h4><p>Opere bajo el sello de la Universidad EAN y la Cámara Colombo-China: confianza inmediata.</p></div>
+      <div class="imp-card"><div class="big">Red 1:1</div><h4>Acceso al ecosistema</h4><p>Conexión directa con empresas, gobierno y universidades de ambos países.</p></div>
+    </div>
+
+    <p class="eyebrow" style="display:block;text-align:center;margin-bottom:18px">Elija su perfil de vinculación</p>
+    <div class="perfiles" id="perfiles"></div>
+
+    <div class="formbox">
+      <h3 id="formTitle">Postúlese a la red 3CN</h3>
+      <p class="lead" id="formLead">Seleccione un perfil arriba y cuéntenos sobre usted. Un coordinador del Centro le contactará para evaluar la vinculación.</p>
+      <div class="frow">
+        <div class="field"><label>Nombre completo</label><input id="fNombre" type="text" placeholder="Su nombre"></div>
+        <div class="field"><label>Organización</label><input id="fOrg" type="text" placeholder="Empresa, firma o institución"></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label>Correo</label><input id="fMail" type="email" placeholder="nombre@correo.com"></div>
+        <div class="field"><label>Teléfono</label><input id="fTel" type="tel" placeholder="+57 ___ ___ ____"></div>
+      </div>
+      <div class="field"><label>Perfil de interés</label>
+        <select id="fPerfil"><option value="">Seleccione…</option><option>Consultor experto</option><option>Proveedor de servicios</option><option>Aliado institucional</option></select>
+      </div>
+      <div class="field"><label>Experiencia o aporte en negocios con China</label><textarea id="fMsg" placeholder="Sectores, servicios, idiomas, casos de éxito, capacidad instalada…"></textarea></div>
+      <label class="consent"><input type="checkbox" id="fConsent"><span>Autorizo a la Universidad EAN el tratamiento de mis datos para evaluar mi vinculación, conforme a su política de tratamiento de datos (Ley 1581 de 2012).</span></label>
+      <button class="cta" style="width:100%" onclick="enviarAliado()">Enviar solicitud de vinculación</button>
+      <div class="fmsg" id="fResp"></div>
+      <p class="notap">Sus datos se usan únicamente para evaluar la vinculación a la red 3CN. La aceptación está sujeta a revisión de la dirección del Centro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PANEL INTERNO (no aparece en la barra) ============ -->
+<section id="admin">
+  <div class="sect wrap">
+    <div class="shead">
+      <span class="sello">管</span>
+      <h2>Panel de Leads · Equipo 3CN</h2>
+      <div class="divisor"></div>
+      <p style="margin-top:14px">Vista interna de los contactos capturados por el sitio. Solo para el equipo del Centro.</p>
+    </div>
+
+    <div class="admin-login" id="adminLogin">
+      <span class="sello" style="margin:0 auto">锁</span>
+      <div class="field"><label>Clave del equipo</label><input id="adminPass" type="password" placeholder="Ingrese la clave" onkeydown="if(event.key==='Enter')loginAdmin()"></div>
+      <button class="cta" style="width:100%" onclick="loginAdmin()">Entrar</button>
+      <div class="fmsg" id="adminMsg"></div>
+    </div>
+
+    <div class="admin-dash" id="adminDash">
+      <div class="admin-bar">
+        <span class="count" id="leadCount">0</span><span style="color:var(--gris)">leads capturados</span>
+        <span class="grow"></span>
+        <button onclick="cargarLeads()">↻ Actualizar</button>
+        <button onclick="abrirLista()">⧉ Abrir en SharePoint/Excel</button>
+        <button onclick="descargarCSV()">⤓ Descargar CSV</button>
+        <button onclick="salirAdmin()">Salir</button>
+      </div>
+      <div class="tablewrap"><table class="leads" id="leadTable"></table></div>
+      <p class="notap" id="leadFoot"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="overlay" id="overlay">
+  <div class="manifiesto" id="manifiesto"></div>
+  <div class="mbtns">
+    <button class="cta ghost" onclick="document.getElementById('overlay').classList.remove('open')">Cerrar</button>
+    <button class="cta" onclick="window.print()">Imprimir / Guardar PDF</button>
+  </div>
+</div>
+
+<footer>
+  <p class="claim2">Cooperación · Confianza · Resultados</p>
+  <p>Centro Colombo Chino de Negocios · Universidad EAN · Cámara Colombo-China<br>
+  colombochino@ean.edu.co · universidadean.edu.co · Bogotá, Colombia</p>
+  <p style="margin-top:14px"><a href="#" onclick="go('admin');return false" style="color:var(--gris);font-size:.78rem">Acceso equipo</a></p>
+</footer>
+
+<script>
+/* ============================================================
+   CONFIGURACIÓN DE CAPTURA DE LEADS · CAMINO A (HubSpot)
+   ------------------------------------------------------------
+   PARA ACTIVAR: pegue su Portal ID y el GUID del formulario de
+   HubSpot. Los encuentra en HubSpot > Marketing > Formularios >
+   (su formulario) > Compartir > "Insertar" / API.
+   Si prefiere Formspree, Zapier o Make, deje los de HubSpot vacíos
+   y pegue la URL del endpoint en "endpointUrl".
+   Mientras todo esté vacío, el sitio funciona y abre el correo
+   del Centro como respaldo (modo demostración).
+   ============================================================ */
+/* ============================================================
+   CONFIGURACIÓN DE CAPTURA DE LEADS · MICROSOFT 365
+   ------------------------------------------------------------
+   Los leads se guardan en SU tenant de Microsoft, sin terceros.
+   Arquitectura: la página envía cada lead a un flujo de
+   POWER AUTOMATE, que lo escribe en una LISTA DE SHAREPOINT
+   (o en un Excel de OneDrive/SharePoint). El equipo ve los
+   leads con sus cuentas EAN. Vea la guía adjunta.
+
+   - endpointUrl : URL del flujo de Power Automate que RECIBE el
+                   lead (disparador "Cuando se recibe una
+                   solicitud HTTP"). Pegue aquí esa URL.
+   - readUrl     : (opcional) URL de un segundo flujo que DEVUELVE
+                   los leads para verlos en el panel interno.
+                   Si lo deja vacío, el equipo ve los leads
+                   abriendo SharePoint/Excel con el botón del panel.
+   - listUrl     : enlace directo a la lista de SharePoint o al
+                   Excel, para abrirlo desde el panel (recomendado).
+   - teamKey     : clave para abrir el panel interno. CÁMBIELA.
+   Si todo está vacío, el sitio funciona en modo demostración
+   (abre el correo del Centro).
+   ============================================================ */
+const LEAD_CONFIG = {
+  hubspotPortalId: '',
+  hubspotFormGuid: '',
+  endpointUrl: '',              // URL del flujo Power Automate (POST)
+  readUrl: '',                  // (opcional) flujo que devuelve los leads (GET)
+  listUrl: '',                  // enlace a la lista de SharePoint o al Excel
+  teamKey: 'eanchina2026',      // clave del panel interno. CÁMBIELA.
+  fallbackEmail: 'colombochino@ean.edu.co'
+};
+
+/* Envía un lead. Devuelve {ok:bool, modo:'hubspot'|'endpoint'|'correo'} */
+async function sendLead(lead){
+  // 1) HubSpot configurado
+  if(LEAD_CONFIG.hubspotPortalId && LEAD_CONFIG.hubspotFormGuid){
+    const url='https://api.hsforms.com/submissions/v3/integration/submit/'
+      +LEAD_CONFIG.hubspotPortalId+'/'+LEAD_CONFIG.hubspotFormGuid;
+    const fields=[
+      {name:'firstname', value:lead.nombre||''},
+      {name:'email',     value:lead.correo||''},
+      {name:'phone',     value:lead.telefono||''},
+      {name:'company',   value:lead.organizacion||''},
+      {name:'message',   value:lead.detalle||''}
+    ];
+    try{
+      const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({fields:fields,context:{pageUri:location.href,pageName:'3CN · '+(lead.tipo||'')}})});
+      return {ok:r.ok, modo:'hubspot'};
+    }catch(e){ return {ok:false, modo:'hubspot'}; }
+  }
+  // 2) Flujo de Power Automate / endpoint genérico.
+  //    Power Automate no siempre devuelve cabeceras CORS, así que
+  //    enviamos en modo 'no-cors' con text/plain: la fila se escribe
+  //    igual aunque el navegador no pueda leer la respuesta.
+  if(LEAD_CONFIG.endpointUrl){
+    try{
+      await fetch(LEAD_CONFIG.endpointUrl,{method:'POST',mode:'no-cors',
+        headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(lead)});
+      return {ok:true, modo:'endpoint'};   // entrega realizada
+    }catch(e){ return {ok:false, modo:'endpoint'}; }
+  }
+  // 3) Respaldo: abre el correo del Centro (modo demostración)
+  const asunto=encodeURIComponent('Lead 3CN · '+(lead.tipo||'')+' · '+(lead.nombre||''));
+  const cuerpo=encodeURIComponent(
+    'Nombre: '+(lead.nombre||'')+'\nCorreo: '+(lead.correo||'')+'\nTeléfono: '+(lead.telefono||'')
+    +'\nOrganización: '+(lead.organizacion||'')+'\nTipo: '+(lead.tipo||'')+'\n\n'+(lead.detalle||''));
+  try{ window.location.href='mailto:'+LEAD_CONFIG.fallbackEmail+'?subject='+asunto+'&body='+cuerpo; }catch(e){}
+  return {ok:true, modo:'correo'};
+}
+const emailOk = m => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m);
+
+/* ================= DATA ================= */
+const fmt = n => n===0 ? 'Gratuito' : (n==null ? 'Cotización a medida' : '$'+n.toLocaleString('es-CO'));
+
+
+const LINEAS = {
+  cultura:  {n:'Línea 1 · Cultura e Idiomas', s:'Lengua, cultura y diplomacia intercultural', sello:'文'},
+  negocios: {n:'Línea 2 · Incubación de Negocios China–Colombia', s:'Consultoría 360° e incubadora binacional', sello:'商'},
+  misiones: {n:'Línea 3 · Misiones Internacionales', s:'Conexión directa con el ecosistema chino', sello:'桥'},
+  convenios:{n:'Línea 4 · Convenios Académicos', s:'Cooperación universitaria de alto nivel', sello:'学'}
+};
+
+const SERV = [
+{id:'man1', ico:'语', linea:'cultura', aud:['b2c'], n:'Chino-mandarín · Nivel 1', p:2350000, real:true,
+ d:'120 horas. Martes y jueves 6–9 p.m. (PAT) o sábados 8 a.m.–12 m. (presencial).',
+ det:['120 horas certificadas','Modalidad PAT entre semana o presencial sábados','Enfoque comunicativo para contextos de negocio'], recibe:'Certificado de 120 horas y nivel comunicativo para presentarse y negociar en mandarín.', impacto:'Para la persona: abre puertas laborales en comercio internacional y multinacionales con presencia en Asia.'},
+{id:'man2', ico:'语', linea:'cultura', aud:['b2c'], n:'Chino-mandarín · Nivel 2', p:2350000, real:true,
+ d:'120 horas. Continúe su ruta hacia la certificación HSK con los mismos horarios del Nivel 1.',
+ det:['120 horas certificadas','Requiere Nivel 1 o prueba de clasificación'], recibe:'Certificado de Nivel 2, listo para preparación HSK.', impacto:'Para la persona: diferencia su hoja de vida y la prepara para roles bilingües.'},
+{id:'man3', ico:'语', linea:'cultura', aud:['b2c'], n:'Chino-mandarín · Nivel 3', p:2350000, real:true,
+ d:'120 horas. Nivel de consolidación para interacción profesional en mandarín.',
+ det:['120 horas certificadas','Preparación para entornos laborales bilingües'], recibe:'Certificado de Nivel 3 y capacidad de interacción profesional en mandarín.', impacto:'Para la persona: la habilita para trabajar directamente con contrapartes y clientes chinos.'},
+{id:'elecman', ico:'课', linea:'cultura', aud:['b2c'], n:'Electiva: Chino Mandarín en el Mundo Real', p:1848000, real:true,
+ d:'Electiva de pregrado, 3 créditos ($616.000/crédito). Lunes y miércoles 3–5 p.m., presencial.',
+ det:['3 créditos académicos','Abierta a estudiantes EAN','Inmersión práctica en situaciones reales'], recibe:'3 créditos homologados y manejo del mandarín en situaciones reales de trabajo.', impacto:'Para el estudiante: una habilidad escasa y de alto valor en el mercado laboral colombiano.'},
+{id:'intercult', ico:'礼', linea:'cultura', aud:['b2b'], n:'Formación Intercultural para Empresas', p:4200000, real:false,
+ d:'Programa in-company de protocolo, guanxi, mianzi y negociación con contrapartes chinas para equipos directivos.',
+ det:['Cohorte cerrada por empresa (hasta 25 personas)','Protocolo de negociación y etiqueta de negocios','Casos reales Colombia–China'], recibe:'Equipo directivo entrenado en protocolo, guanxi y negociación china + guía de etiqueta para su empresa.', impacto:'Para la empresa: reduce el riesgo de negociaciones fallidas por choques culturales.'},
+{id:'calcult', ico:'节', linea:'cultura', aud:['b2b','b2c'], n:'Calendario Cultural Anual (Eventos)', p:0, real:true,
+ d:'Acceso con registro a los 5 eventos del año: Año Nuevo Chino, Mes de la Lengua, Duanwu, Foro Colombo-China y Festival del Medio Otoño.',
+ det:['Networking empresarial y académico','Gastronomía, arte y conferencias','Registro gratuito por evento'], recibe:'Acceso a 5 eventos al año con espacios de networking y agenda de contactos sino-colombianos.', impacto:'Para todos: genera relaciones de confianza, el verdadero capital para hacer negocios en China.'},
+
+{id:'diag', ico:'诊', linea:'negocios', aud:['b2b'], n:'Diagnóstico Empresarial', p:0, real:true,
+ d:'Evaluación integral de su empresa frente al mercado chino con hoja de ruta personalizada. Puerta de entrada · Exclusivo.',
+ det:['Análisis financiero, operativo y estratégico','Análisis de brechas y oportunidades','Certificación de acceso al ecosistema 3CN'], recibe:'Informe de diagnóstico + hoja de ruta a 90 días y certificación de acceso al ecosistema 3CN.', impacto:'Para la empresa o emprendimiento: claridad sobre dónde está y qué pasos dar antes de invertir.'},
+{id:'prov', ico:'验', linea:'negocios', aud:['b2b'], n:'Búsqueda & Validación de Proveedores', p:4500000, real:false,
+ d:'Identificación y verificación de proveedores chinos para importación segura.',
+ det:['Búsqueda calificada en Canton Fair, Alibaba y bases industriales','Due diligence y validación técnica in situ','Enfoque: Importación · Riesgo Cero'], recibe:'Lista corta de proveedores verificados con due diligence, contactos y reporte de riesgo.', impacto:'Para el importador: compra con riesgo cero y márgenes protegidos.'},
+{id:'legal', ico:'法', linea:'negocios', aud:['b2b'], n:'Asesoría Jurídica & Legal Internacional', p:6500000, real:false,
+ d:'Estructuración legal de operaciones bilaterales con mitigación de riesgo.',
+ det:['Contratos internacionales: compraventa, distribución, JV','Registro de marca ante CNIPA','Derecho colombiano + chino · arbitraje ICC'], recibe:'Contratos internacionales redactados, marca registrada ante CNIPA y estructura legal lista para operar.', impacto:'Para la empresa: protege su patrimonio y su marca frente a un marco legal desconocido.'},
+{id:'marca', ico:'牌', linea:'negocios', aud:['b2b'], n:'Posicionamiento de Marca en China', p:8500000, real:false,
+ d:'Estrategias de entrada y posicionamiento de marcas colombianas en el mercado chino.',
+ det:['Joint Venture con socio chino','WFOE: empresa 100% capital extranjero','Enfoque: Exportación · Autoridad · Escala'], recibe:'Estrategia de entrada a China (JV o WFOE) y plan de posicionamiento de su marca.', impacto:'Para la marca colombiana: acceso ordenado a 1.400 millones de consumidores.'},
+{id:'intel', ico:'数', linea:'negocios', aud:['b2b'], n:'Inteligencia Comercial & Observatorio', p:3800000, real:false,
+ d:'Informes sectoriales y monitoreo estratégico para reducir la incertidumbre del mercado chino.',
+ det:['Monitoreo de tendencias de consumo en tiempo real','Metodología de inteligencia bilateral','Rigor académico Universidad EAN'], recibe:'Informe sectorial a la medida + tablero de monitoreo de tendencias de su mercado en China.', impacto:'Para quien decide: cambia la intuición por datos y reduce la incertidumbre.'},
+{id:'logi', ico:'运', linea:'negocios', aud:['b2b'], n:'Logística & Comercio Exterior', p:5500000, real:false,
+ d:'Gestión integral de la cadena de suministro entre Colombia y China, por operación.',
+ det:['Estudios de cadenas de abastecimiento','Asesoría aduanera y normativa','Logística E2E · 25+ días tránsito · 3 puertos clave'], recibe:'Plan logístico extremo a extremo con costos, rutas, tiempos y trámites aduaneros resueltos.', impacto:'Para el operador: ahorra costos y evita demoras y sanciones aduaneras.'},
+{id:'form', ico:'识', linea:'negocios', aud:['b2b','b2c'], n:'Formación Especializada (Diplomados)', p:3900000, real:false,
+ d:'Programas de alto impacto: Comercio Exterior con China e IA aplicada a Negocios Internacionales.',
+ det:['Diplomado en Comercio Exterior con China','IA aplicada a negocios internacionales','Liderazgo global'], recibe:'Diploma de alto impacto y herramientas aplicables a su operación de comercio con China.', impacto:'Para el profesional o equipo: capacidades aplicables desde el primer día.'},
+{id:'incub', ico:'创', linea:'negocios', aud:['b2b'], n:'Incubadora de Proyectos Binacionales', p:7500000, real:false,
+ d:'Acompañamiento de 6 meses para desarrollar modelos de negocio Colombia–China conectados con ecosistemas de innovación chinos.',
+ det:['Desarrollo de modelo de negocio binacional','Conexión con ecosistemas de innovación en China','R&D y propiedad intelectual'], recibe:'Modelo de negocio binacional validado y conexión con un ecosistema de innovación chino.', impacto:'Para el emprendimiento: convierte una idea en un negocio binacional financiable.'},
+{id:'elec1', ico:'课', linea:'negocios', aud:['b2c'], n:'Electiva Minor I · China Business Mindset', p:1848000, real:false,
+ d:'"Ganar en la mesa": claves culturales y tácticas de negociación. Semestre 6S · 3 créditos.',
+ det:['Guanxi y mianzi aplicados a la negociación','Estrategias interculturales con contrapartes chinas'], recibe:'3 créditos y mentalidad de negociación para "ganar en la mesa" con contrapartes chinas.', impacto:'Para el estudiante: ventaja competitiva en entrevistas y proyectos con Asia.'},
+{id:'elec2', ico:'课', linea:'negocios', aud:['b2c'], n:'Electiva Minor II · China Sourcing & Go-to-Market', p:1848000, real:false,
+ d:'Proveedores, alianzas y logística para crecer desde China. Semestre 7S · 3 créditos.',
+ det:['Identificación de oportunidades comerciales','Due diligence de proveedores chinos'], recibe:'3 créditos y método para encontrar y validar proveedores y aliados en China.', impacto:'Para el estudiante: método práctico que pocos profesionales dominan.'},
+{id:'elec3', ico:'课', linea:'negocios', aud:['b2c'], n:'Electiva Minor III · TradeOps China–Colombia', p:1848000, real:false,
+ d:'Incoterms, pagos, riesgos y cumplimiento. Semestre 8S · 3 créditos.',
+ det:['Operaciones de importación y exportación','Incoterms y documentación internacional'], recibe:'3 créditos y dominio operativo de Incoterms, pagos y cumplimiento aduanero.', impacto:'Para el estudiante: empleabilidad inmediata en comercio exterior.'},
+{id:'elec4', ico:'课', linea:'negocios', aud:['b2c'], n:'Electiva Minor IV · IA aplicada a Negocios con China', p:1848000, real:false,
+ d:'"AI Tech Maker": soluciones AI-native para negocios internacionales. Semestre 8S · 3 créditos.',
+ det:['Soluciones AI-native para comercio global','Aliado: China AI Tech Maker'], recibe:'3 créditos y un prototipo de solución AI-native aplicada a negocios con China.', impacto:'Para el estudiante: posiciona su perfil en la frontera de IA y negocios globales.'},
+
+{id:'misemp', ico:'桥', linea:'misiones', aud:['b2b'], n:'Misión Empresarial Anual a China', p:18500000, real:false,
+ d:'Agenda de 10 días con visitas industriales, Canton Fair, ruedas de inversión y reuniones con gobierno y empresas. Por participante, sin tiquetes aéreos.',
+ det:['Agenda empresarial y gubernamental curada','Acompañamiento bilingüe permanente','Cupo limitado por cohorte'], recibe:'Agenda de 10 días en China con visitas, citas de inversión y reuniones de gobierno cerradas para usted.', impacto:'Para la empresa: acelera años de relacionamiento en una sola misión.'},
+{id:'rueda', ico:'会', linea:'misiones', aud:['b2b'], n:'Rueda de Negocios Bilateral (Bogotá)', p:1500000, real:false,
+ d:'Citas 1:1 con compradores y aliados chinos en el marco del Foro Colombo-China de septiembre.',
+ det:['Matchmaking previo según su sector','Mínimo 5 citas garantizadas','Traducción consecutiva incluida'], recibe:'Mínimo 5 citas 1:1 con compradores o aliados chinos preseleccionados según su sector.', impacto:'Para la empresa: cierra oportunidades reales sin viajar a China.'},
+{id:'misacad', ico:'行', linea:'misiones', aud:['b2c'], n:'Misión Académica de Estudiantes a China', p:12900000, real:false,
+ d:'Inmersión académica y cultural para estudiantes y docentes EAN en universidades aliadas. Sin tiquetes aéreos.',
+ det:['Universidades y empresas anfitrionas en China','Créditos homologables según programa','Acompañamiento institucional EAN'], recibe:'Inmersión académica en China con créditos homologables y certificado institucional EAN.', impacto:'Para el estudiante: una experiencia que transforma su perspectiva y su red.'},
+
+{id:'doble', ico:'位', linea:'convenios', aud:['b2c'], n:'Dobles Titulaciones y Módulos Compartidos', p:null, real:true,
+ d:'Programas conjuntos con universidades chinas aliadas para pregrado y posgrado.',
+ det:['Doble titulación internacional','Módulos compartidos con docentes chinos','Convenio institucional: estructura según programa'], recibe:'Doble titulación internacional reconocida en Colombia y China.', impacto:'Para el estudiante: un título con reconocimiento internacional.'},
+{id:'coil', ico:'网', linea:'convenios', aud:['b2c','b2b'], n:'COIL & Tandem Colombia–China', p:null, real:true,
+ d:'Aprendizaje colaborativo internacional en línea e intercambio lingüístico entre estudiantes de ambos países.',
+ det:['Proyectos COIL entre cursos espejo','Tandem de práctica español–mandarín','Sin costo para estudiantes de instituciones aliadas'], recibe:'Proyecto colaborativo internacional certificado y red de pares en China.', impacto:'Para el estudiante: experiencia internacional sin salir del país.'},
+{id:'coop', ico:'研', linea:'convenios', aud:['b2b'], n:'Co-creación de Investigación y Transferencia', p:null, real:true,
+ d:'Proyectos académicos y de investigación conjuntos, transferencia de conocimiento universidad–empresa y soluciones sostenibles.',
+ det:['Co-creación de proyectos de investigación','ODEM: datos para comunicar oportunidades','Diseño de soluciones con enfoque sostenible'], recibe:'Proyecto de investigación conjunto y transferencia de conocimiento universidad–empresa.', impacto:'Para la institución o empresa: nuevo conocimiento y soluciones aplicadas.'},
+{id:'movil', ico:'飞', linea:'convenios', aud:['b2c'], n:'Movilidad de Estudiantes y Docentes', p:null, real:true,
+ d:'Intercambios semestrales y estancias cortas con universidades chinas gestionadas por la Dirección de Relaciones Internacionales.',
+ det:['Intercambio semestral o estancia corta','Becas y apoyos según convenio','Preparación lingüística previa con la Línea 1'], recibe:'Semestre o estancia en una universidad china con apoyos de movilidad gestionados.', impacto:'Para el estudiante: inmersión total que potencia idioma, red y empleabilidad.'}
+];
+
+const EVENTOS = [
+ {m:'Enero · Febrero', n:'Festival del Año Nuevo Chino', d:'Inicio del calendario lunar: gastronomía, muestras artísticas, networking empresarial y conferencias sobre tendencias económicas de China.'},
+ {m:'Abril', n:'Mes de la Lengua y Cultura China', d:'Talleres de mandarín, caligrafía, ceremonia del té, cine chino y charlas interculturales para estudiantes, docentes y empresarios.'},
+ {m:'Junio', n:'Festival del Bote del Dragón (Duanwu)', d:'Historia y tradiciones chinas, competencias simbólicas, gastronomía e integración cultural.'},
+ {m:'Septiembre', n:'Foro Colombo-China de Innovación y Negocios', d:'Evento insignia anual: comercio bilateral, innovación, emprendimiento, tecnología e inversión. Incluye la Rueda de Negocios Bilateral.'},
+ {m:'Septiembre · Octubre', n:'Festival del Medio Otoño (Moon Festival)', d:'Música, poesía, mooncakes y fortalecimiento de los lazos entre las comunidades china y colombiana.'}
+];
+
+const BUNDLES = {
+ b2b:[
+  {n:'Ruta Importador', items:['diag','prov','logi','legal'], d:'Para empresas que compran en China y quieren hacerlo con riesgo cero.'},
+  {n:'Ruta Exportador', items:['diag','intel','marca','misemp'], d:'Para marcas colombianas que quieren conquistar al consumidor chino.'},
+  {n:'Ruta Innovación', items:['diag','incub','coop','intercult'], d:'Para incubar un proyecto binacional con respaldo académico y cultural.'}
+ ],
+ b2c:[
+  {n:'Ruta Talento Bilingüe', items:['man1','man2','man3'], d:'La ruta completa de mandarín para perfiles profesionales globales.'},
+  {n:'Ruta Minor en Negocios con China', items:['elec1','elec2','elec3','elec4'], d:'Las 4 electivas del Minor: mentalidad, sourcing, operaciones e IA.'},
+  {n:'Ruta Inmersión China', items:['man1','elecman','misacad'], d:'Idioma + electiva práctica + misión académica en China.'}
+ ]
+};
+
+const QUIZ = [
+ {q:'¿Su empresa ya tiene experiencia comercial con China?', o:[['Ninguna, estamos explorando',0,['diag','intercult']],['Hemos hecho compras o ventas puntuales',1,['diag']],['Operamos con China regularmente',2,[]]]},
+ {q:'¿Cuál es su interés principal?', o:[['Importar productos o insumos',1,['prov','logi']],['Exportar o posicionar mi marca en China',1,['marca','intel']],['Formar talento o aprender el idioma',1,['man1','form']]]},
+ {q:'¿Conoce la cultura de negociación china (guanxi, mianzi, protocolo)?', o:[['No, sería nuestra primera aproximación',0,['intercult','elec1']],['Algo, por experiencia propia',1,['intercult']],['Sí, tenemos equipo con experiencia',2,[]]]},
+ {q:'¿Tiene proveedores o socios chinos verificados?', o:[['No tenemos contactos en China',0,['prov']],['Tenemos contactos sin verificar',1,['prov']],['Sí, con due diligence realizada',2,[]]]},
+ {q:'¿Su marca o propiedad intelectual está protegida en China?', o:[['No sabía que debía registrarse allá',0,['legal']],['Está en proceso',1,['legal']],['Sí, registrada ante CNIPA',2,[]]]},
+ {q:'¿Cuenta con información de mercado actualizada sobre su sector en China?', o:[['No, decidimos por intuición',0,['intel']],['Usamos fuentes públicas generales',1,['intel']],['Tenemos inteligencia de mercado propia',2,[]]]},
+ {q:'¿Domina los Incoterms, pagos internacionales y aduanas con China?', o:[['Es nuestro mayor temor',0,['logi','elec3']],['Conocemos lo básico',1,['logi']],['Tenemos área de comercio exterior',2,[]]]},
+ {q:'¿Alguien de su equipo habla mandarín?', o:[['Nadie',0,['man1']],['Nivel básico',1,['man2']],['Sí, nivel profesional',2,[]]]},
+ {q:'¿Ha participado en ferias o misiones comerciales en China?', o:[['Nunca',0,['misemp','rueda']],['En ferias virtuales o ruedas locales',1,['misemp']],['Sí, presencialmente en China',2,[]]]},
+ {q:'¿Qué tan listo está su modelo de negocio para escalar en Asia?', o:[['Es una idea en exploración',0,['incub']],['Tenemos plan sin validar',1,['incub','diag']],['Modelo validado y en operación',2,[]]]}
+];
+
+/* ================= STATE ================= */
+let qi=0, score=0, recSet=new Set(['diag']);
+let cart=new Set(), mode='b2b';
+
+/* ================= TABS ================= */
+function go(tab){
+  document.querySelectorAll('main>section').forEach(s=>s.classList.toggle('active',s.id===tab));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.id==='tab-'+tab));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ================= QUIZ ================= */
+const LETRAS=['A','B','C'];
+function renderQ(){
+  const q=QUIZ[qi];
+  document.getElementById('qnum').textContent='Pregunta '+(qi+1)+' de '+QUIZ.length;
+  document.getElementById('qtext').textContent=q.q;
+  document.getElementById('qbarFill').style.width=(qi/QUIZ.length*100)+'%';
+  const box=document.getElementById('qopts'); box.innerHTML='';
+  q.o.forEach((op,ix)=>{
+    const b=document.createElement('button'); b.className='qopt';
+    b.innerHTML='<em>'+LETRAS[ix]+'</em><span>'+op[0]+'</span>';
+    b.onclick=()=>{score+=op[1]; op[2].forEach(r=>recSet.add(r)); qi++;
+      qi<QUIZ.length?renderQ():showResult();};
+    box.appendChild(b);
+  });
+}
+function showResult(){
+  document.getElementById('qbody').style.display='none';
+  document.getElementById('qresult').style.display='block';
+  document.getElementById('qbarFill').style.width='100%';
+  document.getElementById('rscore').textContent=score+' / 20';
+  let lbl,desc;
+  if(score<=7){lbl='Perfil Explorador · 探索者';desc='Está en el punto de partida ideal: el momento de construir bases culturales, de información y de aliados antes de invertir. Su ruta empieza por el diagnóstico asistido y la preparación intercultural.';}
+  else if(score<=14){lbl='Perfil En Preparación · 准备中';desc='Tiene avances reales pero brechas concretas que hoy le generan riesgo o le cuestan oportunidades. Los servicios recomendados atacan exactamente esas brechas.';}
+  else{lbl='Perfil Listo para China · 启航';desc='Su empresa está madura para operar o escalar en China. Su prioridad debe ser la conexión directa con el ecosistema: misiones, posicionamiento e inteligencia continua.';}
+  document.getElementById('rlabel').textContent=lbl;
+  document.getElementById('rdesc').textContent=desc;
+  const rb=document.getElementById('rrecs'); rb.innerHTML='';
+  [...recSet].slice(0,6).forEach(id=>{
+    const s=SERV.find(x=>x.id===id); if(!s)return;
+    rb.insertAdjacentHTML('beforeend','<div class="rrec"><b>'+s.n+'</b><span>'+fmt(s.p)+(s.p&&!s.real?'*':'')+'</span></div>');
+  });
+}
+function addRecs(){ recSet.forEach(id=>cart.add(id)); syncAll(); go('paquetes'); }
+async function enviarDiagnostico(){
+  const nombre=document.getElementById('dNombre').value.trim();
+  const correo=document.getElementById('dMail').value.trim();
+  const tel=document.getElementById('dTel').value.trim();
+  const org=document.getElementById('dOrg').value.trim();
+  const consent=document.getElementById('dConsent').checked;
+  const resp=document.getElementById('dResp');
+  if(!nombre||!emailOk(correo)){resp.className='fmsg err show';resp.textContent='Ingrese su nombre y un correo válido.';return;}
+  if(!consent){resp.className='fmsg err show';resp.textContent='Debe autorizar el tratamiento de datos para que podamos contactarle.';return;}
+  const perfil=document.getElementById('rlabel').textContent;
+  const recs=[...recSet].map(id=>{const s=SERV.find(x=>x.id===id);return s?s.n:'';}).filter(Boolean).join(', ');
+  resp.className='fmsg ok show';resp.textContent='Enviando…';
+  const r=await sendLead({tipo:'Diagnóstico',nombre:nombre,correo:correo,telefono:tel,organizacion:org,
+    detalle:'Perfil: '+perfil+' · Puntaje: '+score+'/20\nServicios recomendados: '+recs});
+  resp.className='fmsg '+(r.ok?'ok':'err')+' show';
+  resp.innerHTML=r.ok?'¡Gracias, '+nombre+'! Recibimos sus datos y un asesor le contactará pronto.':'No pudimos enviar sus datos. Escríbanos a '+LEAD_CONFIG.fallbackEmail+'.';
+}
+function resetQuiz(){ qi=0;score=0;recSet=new Set(['diag']);
+  document.getElementById('qbody').style.display='block';
+  document.getElementById('qresult').style.display='none'; renderQ(); }
+
+/* ================= CATALOGO ================= */
+let filtro='todas';
+function renderFiltros(){
+  const f=document.getElementById('filtros');
+  let html='<button class="chip '+(filtro==='todas'?'on':'')+'" onclick="setFiltro(\'todas\')">Todas las líneas</button>';
+  Object.keys(LINEAS).forEach(k=>{
+    html+='<button class="chip '+(filtro===k?'on':'')+'" onclick="setFiltro(\''+k+'\')">'+LINEAS[k].n.split('·')[1].trim()+'</button>';
+  });
+  f.innerHTML=html;
+}
+function setFiltro(x){filtro=x;renderFiltros();renderCat();}
+function cardHTML(s, compact){
+  const inCart=cart.has(s.id);
+  const audB=s.aud.map(a=>'<span class="badge '+a+'">'+(a==='b2b'?'Empresas':'Personas')+'</span>').join('');
+  const gratis=s.p===0?'<span class="badge gratis">Gratuito</span>':'';
+  const recibe=s.recibe?'<div class="recibe"><span class="tag">得</span><span><b>Usted recibe</b>'+s.recibe+'</span></div>':'';
+  return '<div class="card">'
+   +'<div class="badges">'+gratis+audB+'</div>'
+   +'<div class="cico">'+s.ico+'</div>'
+   +'<h4>'+s.n+'</h4>'
+   +'<p>'+s.d+'</p>'
+   +recibe
+   +'<div class="precio">'+fmt(s.p)+(s.p&&!s.real?'<small>* Precio estimado por confirmar</small>':(s.p?'<small>Precio vigente</small>':''))+'</div>'
+   +(compact?'':'<div class="detalle" id="det-'+s.id+'"><ul>'+s.det.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+(s.impacto?'<div class="impacto"><b>Su impacto</b>'+s.impacto+'</div>':'')+'</div>')
+   +'<div class="cardbtns">'
+   +(compact?'':'<button class="bdet" onclick="document.getElementById(\'det-'+s.id+'\').classList.toggle(\'open\')">Ver impacto</button>')
+   +'<button class="badd '+(inCart?'in':'')+'" onclick="toggleCart(\''+s.id+'\')">'+(inCart?'✓ En mi paquete':'Agregar al paquete')+'</button>'
+   +'</div></div>';
+}
+function renderCat(){
+  const c=document.getElementById('catalogo'); let html='';
+  Object.keys(LINEAS).forEach(k=>{
+    if(filtro!=='todas'&&filtro!==k)return;
+    const v=LINEAS[k], items=SERV.filter(s=>s.linea===k);
+    html+='<div class="lineah"><span class="sello">'+v.sello+'</span><div><h3>'+v.n+'</h3><small>'+v.s+'</small></div></div>'
+        +'<div class="grid">'+items.map(s=>cardHTML(s,false)).join('')+'</div>';
+  });
+  c.innerHTML=html;
+}
+
+/* ================= CALENDARIO ================= */
+function renderCal(){
+  document.getElementById('tline').innerHTML=EVENTOS.map(e=>
+   '<div class="tev"><div><span class="sello">节</span></div>'
+   +'<div class="body"><em>'+e.m+'</em><b>'+e.n+'</b><p>'+e.d+'</p></div></div>').join('');
+}
+
+/* ================= PAQUETES ================= */
+function setMode(m){mode=m;
+  document.getElementById('mb2b').classList.toggle('on',m==='b2b');
+  document.getElementById('mb2c').classList.toggle('on',m==='b2c');
+  document.getElementById('modeLabel').textContent=m==='b2b'?'(empresas)':'(personas)';
+  renderBundles();renderQuick();}
+function renderBundles(){
+  document.getElementById('bundles').innerHTML=BUNDLES[mode].map(b=>{
+    const tot=b.items.reduce((a,id)=>{const s=SERV.find(x=>x.id===id);return a+(s.p||0);},0);
+    return '<div class="bundle"><h4>'+b.n+'</h4><p>'+b.d+'</p>'
+     +'<ul>'+b.items.map(id=>'<li>'+SERV.find(x=>x.id===id).n+'</li>').join('')+'</ul>'
+     +'<div class="precio" style="margin-bottom:14px">'+fmt(tot)+'<small>Valor antes de descuento de paquete</small></div>'
+     +'<button class="badd" style="width:100%;padding:12px" onclick=\'addBundle('+JSON.stringify(b.items)+')\'>Elegir esta ruta</button></div>';
+  }).join('');
+}
+function addBundle(items){items.forEach(id=>cart.add(id));syncAll();}
+function renderQuick(){
+  document.getElementById('quickcat').innerHTML=
+    SERV.filter(s=>s.aud.includes(mode)).map(s=>cardHTML(s,true)).join('');
+}
+function toggleCart(id){cart.has(id)?cart.delete(id):cart.add(id);syncAll();}
+function syncAll(){renderCat();renderQuick();renderCart();
+  document.getElementById('cartCount').textContent=cart.size;}
+function cartCalc(){
+  const items=[...cart].map(id=>SERV.find(x=>x.id===id)).filter(Boolean);
+  const sub=items.reduce((a,s)=>a+(s.p||0),0);
+  const pagos=items.filter(s=>s.p>0).length;
+  const desc=pagos>=3?Math.round(sub*0.10):0;
+  return {items:items,sub:sub,desc:desc,tot:sub-desc};
+}
+function renderCart(){
+  const c=cartCalc();
+  const ci=document.getElementById('cartItems'), ct=document.getElementById('cartTotals');
+  if(!c.items.length){ci.innerHTML='<p class="vacio">Aún no ha agregado servicios. Elija una ruta sugerida o agregue servicios del catálogo.</p>';ct.innerHTML='';return;}
+  ci.innerHTML=c.items.map(s=>'<div class="citem"><b>'+s.n+'</b>'
+    +'<span class="cp">'+fmt(s.p)+(s.p&&!s.real?'*':'')+'</span>'
+    +'<button title="Quitar" onclick="toggleCart(\''+s.id+'\')">✕</button></div>').join('');
+  ct.innerHTML='<div class="tot"><span>Subtotal</span><span>'+fmt(c.sub)+'</span></div>'
+    +(c.desc?'<div class="tot"><span>Descuento de paquete (10%)*</span><span>−$'+c.desc.toLocaleString('es-CO')+'</span></div>':'')
+    +'<div class="tot final"><span>Total del paquete</span><span>'+fmt(c.tot)+'</span></div>';
+}
+function openManifest(){
+  const c=cartCalc();
+  if(!c.items.length){alert('Agregue al menos un servicio para generar su paquete.');return;}
+  // Captura de lead (opcional pero recomendada): si dejó datos, los registramos
+  const pn=document.getElementById('pNombre'), pm=document.getElementById('pMail'),
+        pt=document.getElementById('pTel'), pc=document.getElementById('pConsent'),
+        pr=document.getElementById('pResp');
+  if(pn.value.trim()||pm.value.trim()){
+    if(!emailOk(pm.value.trim())){pr.className='fmsg err show';pr.textContent='El correo no es válido. Corríjalo o déjelo vacío para solo descargar el paquete.';return;}
+    if(!pc.checked){pr.className='fmsg err show';pr.textContent='Marque la autorización de datos para que un asesor le contacte.';return;}
+    const lista=c.items.map(s=>s.n+' ('+fmt(s.p)+')').join('; ');
+    pr.className='fmsg ok show';pr.textContent='Enviando su paquete…';
+    sendLead({tipo:'Paquete '+(mode==='b2b'?'B2B':'B2C'),nombre:pn.value.trim(),correo:pm.value.trim(),
+      telefono:pt.value.trim(),detalle:'Total: '+fmt(c.tot)+'\nServicios: '+lista})
+      .then(r=>{pr.className='fmsg '+(r.ok?'ok':'err')+' show';
+        pr.innerHTML=r.ok?'¡Listo, '+pn.value.trim()+'! Su paquete quedó registrado y un asesor le contactará.':'No pudimos registrar su paquete. Escríbanos a '+LEAD_CONFIG.fallbackEmail+'.';});
+  }
+  const hoy=new Date().toLocaleDateString('es-CO',{year:'numeric',month:'long',day:'numeric'});
+  document.getElementById('manifiesto').innerHTML=
+   '<div class="stamp">桥</div>'
+   +'<h3>Paquete de Servicios 3CN</h3>'
+   +'<p class="sub">Centro Colombo Chino de Negocios · Universidad EAN · '+hoy+' · '+(mode==='b2b'?'Empresarial (B2B)':'Personal (B2C)')+'</p>'
+   +c.items.map(s=>'<div class="mline"><span>'+s.n+(s.p&&!s.real?' *':'')+'</span><span>'+fmt(s.p)+'</span></div>').join('')
+   +'<div class="mline"><span><b>Subtotal</b></span><span>'+fmt(c.sub)+'</span></div>'
+   +(c.desc?'<div class="mline"><span><b>Descuento de paquete (10%)*</b></span><span>−$'+c.desc.toLocaleString('es-CO')+'</span></div>':'')
+   +'<div class="mtot"><span>TOTAL DEL PAQUETE</span><span>'+fmt(c.tot)+'</span></div>'
+   +'<p class="mfoot">* Precios estimados de referencia y descuento de paquete sujetos a confirmación por la dirección del Centro. Los servicios de convenio institucional se estructuran a la medida. Próximo paso: envíe este resumen a <b>colombochino@ean.edu.co</b> o agende su sesión gratuita de 30 minutos con un asesor del Centro.<br><br>Cooperación · Confianza · Resultados</p>';
+  document.getElementById('overlay').classList.add('open');
+}
+
+/* ================= ALIADOS ================= */
+const PERFILES=[
+ {k:'Consultor experto', ico:'师',
+  rol:'Consultores, abogados, ingenieros y expertos sectoriales con conocimiento del mercado chino que quieren prestar servicios bajo el Centro.',
+  gain:['Clientes calificados que llegan vía el Diagnóstico Gratuito','Honorarios por proyecto bajo el respaldo de marca EAN','Formación y comunidad de práctica binacional'],
+  give:['Experiencia comprobable en negocios con China','Disponibilidad para atender proyectos asignados','Estándares de calidad y ética del Centro']},
+ {k:'Proveedor de servicios', ico:'企',
+  rol:'Firmas de logística, legal, traducción, tecnología o financieras que quieren integrarse a la red de ejecución del Centro.',
+  gain:['Flujo de demanda preseleccionada por sector','Sello de "Aliado validado 3CN" y co-branding','Visibilidad en eventos y misiones'],
+  give:['Portafolio y capacidad instalada verificable','Tarifas preferenciales para clientes del Centro','Cumplimiento y trazabilidad de servicio']},
+ {k:'Aliado institucional', ico:'校',
+  rol:'Universidades, cámaras, gremios y entidades de gobierno que buscan cooperación académica y comercial Colombia–China.',
+  gain:['Acceso a la red de empresas y universidades del ecosistema','Co-creación de investigación, eventos y convenios','Proyección bilateral conjunta'],
+  give:['Convenio marco de cooperación','Contrapartida académica o institucional','Compromiso con agendas conjuntas']}
+];
+let perfilSel=null;
+function renderPerfiles(){
+  document.getElementById('perfiles').innerHTML=PERFILES.map((p,i)=>
+   '<div class="perfil'+(perfilSel===i?' sel':'')+'" onclick="pickPerfil('+i+')">'
+   +'<div class="cico">'+p.ico+'</div>'
+   +'<h4>'+p.k+'</h4>'
+   +'<p class="rol">'+p.rol+'</p>'
+   +'<div class="blk gain"><b>Qué recibe</b><ul>'+p.gain.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>'
+   +'<div class="blk give"><b>Qué aporta</b><ul>'+p.give.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>'
+   +'<button class="pick">'+(perfilSel===i?'✓ Perfil seleccionado':'Elegir este perfil')+'</button>'
+   +'</div>').join('');
+}
+function pickPerfil(i){
+  perfilSel=i; renderPerfiles();
+  document.getElementById('fPerfil').value=PERFILES[i].k;
+  document.getElementById('formTitle').textContent='Postúlese como '+PERFILES[i].k;
+  document.getElementById('formLead').textContent='Cuéntenos sobre usted. Un coordinador del Centro evaluará su vinculación como '+PERFILES[i].k.toLowerCase()+'.';
+  const fb=document.querySelector('.formbox');
+  if(fb&&fb.scrollIntoView)fb.scrollIntoView({behavior:'smooth',block:'center'});
+}
+async function enviarAliado(){
+  const nombre=document.getElementById('fNombre').value.trim();
+  const org=document.getElementById('fOrg').value.trim();
+  const mail=document.getElementById('fMail').value.trim();
+  const tel=document.getElementById('fTel').value.trim();
+  const perfil=document.getElementById('fPerfil').value;
+  const msg=document.getElementById('fMsg').value.trim();
+  const consent=document.getElementById('fConsent').checked;
+  const resp=document.getElementById('fResp');
+  if(!nombre||!perfil||!emailOk(mail)){
+    resp.className='fmsg err show';
+    resp.textContent='Complete su nombre, un correo válido y seleccione un perfil de vinculación.';
+    return;
+  }
+  if(!consent){resp.className='fmsg err show';resp.textContent='Debe autorizar el tratamiento de datos para enviar su solicitud.';return;}
+  resp.className='fmsg ok show';resp.textContent='Enviando su solicitud…';
+  const r=await sendLead({tipo:'Aliado · '+perfil,nombre:nombre,correo:mail,telefono:tel,organizacion:org,
+    detalle:'Perfil: '+perfil+'\nExperiencia / aporte:\n'+msg});
+  resp.className='fmsg '+(r.ok?'ok':'err')+' show';
+  resp.innerHTML=r.ok
+    ?'¡Gracias, '+nombre+'! Su solicitud como <b>'+perfil+'</b> quedó registrada. Un coordinador del Centro le contactará.'
+    :'No pudimos enviar su solicitud. Escríbanos a <b>'+LEAD_CONFIG.fallbackEmail+'</b>.';
+}
+
+/* ================= PANEL INTERNO (LEADS) ================= */
+let LEADS=[]; let adminUnlocked=false;
+function loginAdmin(){
+  const v=document.getElementById('adminPass').value;
+  const msg=document.getElementById('adminMsg');
+  if(v!==LEAD_CONFIG.teamKey){msg.className='fmsg err show';msg.textContent='Clave incorrecta.';return;}
+  adminUnlocked=true;
+  document.getElementById('adminLogin').style.display='none';
+  document.getElementById('adminDash').classList.add('on');
+  cargarLeads();
+}
+function salirAdmin(){
+  adminUnlocked=false;
+  document.getElementById('adminDash').classList.remove('on');
+  document.getElementById('adminLogin').style.display='block';
+  document.getElementById('adminPass').value='';
+  document.getElementById('adminMsg').className='fmsg';
+  go('inicio');
+}
+async function cargarLeads(){
+  const foot=document.getElementById('leadFoot');
+  const url=LEAD_CONFIG.readUrl||LEAD_CONFIG.endpointUrl;
+  if(!url){
+    foot.textContent='Aún no ha conectado el flujo de lectura. Use el botón "Abrir en SharePoint/Excel" para ver los leads, o configure readUrl con un flujo de Power Automate que los devuelva.';
+    renderLeads([]); return;
+  }
+  foot.textContent='Cargando…';
+  try{
+    const sep=url.indexOf('?')>-1?'&':'?';
+    const r=await fetch(url+sep+'token='+encodeURIComponent(LEAD_CONFIG.teamKey));
+    const data=await r.json();
+    let rows=[];
+    if(Array.isArray(data) && data.length && Array.isArray(data[0])){
+      const head=data[0].map(h=>(''+h).toLowerCase());
+      const ix=n=>head.indexOf(n);
+      rows=data.slice(1).map(r=>({
+        fecha:r[ix('fecha')]||'', tipo:r[ix('tipo')]||'',
+        nombre:r[ix('nombre')]||'', correo:r[ix('correo')]||'',
+        telefono:r[ix('teléfono')>-1?ix('teléfono'):ix('telefono')]||'',
+        organizacion:r[ix('organización')>-1?ix('organización'):ix('organizacion')]||'',
+        detalle:r[ix('detalle')]||''}));
+    } else if(Array.isArray(data)){ rows=data; }
+    LEADS=rows.reverse();
+    renderLeads(LEADS);
+    foot.textContent='Fuente: su tenant de Microsoft 365. Pulse ↻ para actualizar.';
+  }catch(e){
+    foot.textContent='No se pudo leer el flujo desde el navegador (es común con Power Automate por CORS). Use "Abrir en SharePoint/Excel" para ver los leads con su cuenta EAN.';
+    renderLeads([]);
+  }
+}
+function abrirLista(){
+  if(LEAD_CONFIG.listUrl){ window.open(LEAD_CONFIG.listUrl,'_blank'); }
+  else{ document.getElementById('leadFoot').textContent='Configure listUrl con el enlace a su lista de SharePoint o al Excel.'; }
+}
+function renderLeads(rows){
+  document.getElementById('leadCount').textContent=rows.length;
+  const t=document.getElementById('leadTable');
+  if(!rows.length){t.innerHTML='<tr><td style="padding:24px;color:var(--gris)">Sin leads por ahora.</td></tr>';return;}
+  t.innerHTML='<tr><th>Fecha</th><th>Tipo</th><th>Nombre</th><th>Correo</th><th>Teléfono</th><th>Organización</th><th>Detalle</th></tr>'
+   +rows.map(l=>'<tr>'
+     +'<td>'+esc(fechaCorta(l.fecha))+'</td>'
+     +'<td><span class="tipo-pill">'+esc(l.tipo)+'</span></td>'
+     +'<td>'+esc(l.nombre)+'</td>'
+     +'<td>'+esc(l.correo)+'</td>'
+     +'<td>'+esc(l.telefono)+'</td>'
+     +'<td>'+esc(l.organizacion)+'</td>'
+     +'<td class="det">'+esc(l.detalle)+'</td>'
+   +'</tr>').join('');
+}
+function esc(s){return (''+(s==null?'':s)).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+function fechaCorta(f){ if(!f)return''; const d=new Date(f); return isNaN(d)?(''+f):d.toLocaleString('es-CO',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}); }
+function descargarCSV(){
+  const cols=['fecha','tipo','nombre','correo','telefono','organizacion','detalle'];
+  const head=['Fecha','Tipo','Nombre','Correo','Teléfono','Organización','Detalle'];
+  const esc=v=>'"'+(''+(v==null?'':v)).replace(/"/g,'""')+'"';
+  const lines=[head.map(esc).join(',')].concat(LEADS.map(l=>cols.map(c=>esc(l[c])).join(',')));
+  const blob=new Blob(['\ufeff'+lines.join('\n')],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='leads_3cn_'+new Date().toISOString().slice(0,10)+'.csv';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+/* INIT */
+renderQ();renderFiltros();renderCat();renderCal();renderPerfiles();setMode('b2b');renderCart();
+</script>
+</body>
+</html>
